@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" role="img" aria-labelledby="title desc">
-<title id="title">Gökyüzünde uçak illüstrasyonu</title><desc id="desc">Mavi tonlarda gökyüzü, bulutlar ve ufka doğru yükselen beyaz bir yolcu uçağı.</desc>
-<defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#12365a"/><stop offset="1" stop-color="#061321"/></linearGradient><linearGradient id="plane" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#8dd8ff"/></linearGradient><radialGradient id="glow"><stop stop-color="#27c8c5" stop-opacity=".42"/><stop offset="1" stop-color="#27c8c5" stop-opacity="0"/></radialGradient></defs>
-<rect width="760" height="560" rx="42" fill="url(#sky)"/><circle cx="530" cy="230" r="245" fill="url(#glow)"/>
-<g fill="#c9eaff" opacity=".7"><circle cx="112" cy="94" r="3"/><circle cx="201" cy="154" r="2"/><circle cx="622" cy="86" r="3"/><circle cx="680" cy="330" r="2"/><circle cx="90" cy="390" r="2"/><circle cx="350" cy="65" r="2"/></g>
-<g fill="#8cc9ed" opacity=".3"><path d="M0 430c70-35 130-26 205 0s145 28 225 0 190-23 330 9v121H0z"/><path d="M0 485c95-24 174-15 268 5s182 10 266-5 145-11 226 6v69H0z"/></g>
-<g transform="translate(110 110) rotate(-14 270 170)"><path d="M76 191c-18-6-24-18-18-31l27-14 187-28 77-94c9-11 24-14 37-9l10 4-42 110 138 18c21 3 34 13 34 23s-13 20-34 23l-138 18 42 110-10 4c-13 5-28 2-37-9l-77-94-187-28-27-14c-6-13 0-25 18-31l116-15z" fill="url(#plane)" stroke="#d8f4ff" stroke-width="3"/><path d="M267 163l-25 16-82-6 85-24z" fill="#3aa8d1" opacity=".7"/><path d="M267 219l-25-16-82 6 85 24z" fill="#3aa8d1" opacity=".7"/><path d="M437 165l-70-10 16-24z" fill="#5eb9dc" opacity=".6"/></g>
-<path d="M56 520h648" stroke="#70cde6" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>
-</svg>
